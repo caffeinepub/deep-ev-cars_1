@@ -1,0 +1,174 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 7,
+  "summary": "Build a modern, premium, futuristic multi-page EV marketing website titled “Deep EV Cars” with smooth animations, dark neon theme, and a persistent footer text “Powered by Deepak”.",
+  "architectural_notes": [
+    "Tech stack options discussed: plain HTML/CSS/JS OR React+Tailwind+Framer Motion OR Next.js with animations; can also use GSAP for animations."
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-create-a-multi-page-website-for-deep-ev-cars-with-these-routes-pages-home-landing-about-us-ev-models-extras-features-and-contact-provide-a-sticky-navbar-that-links-to-each-page-and-visually-indicates-the-active-page",
+      "title": "Create a multi-page website for “Deep EV Cars” with these routes/pages: Home (landing), About Us, EV Models, Extras/Features, and Contact. Provide a sticky navbar that links to each page and visually indicates the active page.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-coherent-premium-futuristic-dark-ui-theme-across-the-entire-site-black-dark-gray-base-with-neon-blue-green-accents-premium-typography-consistent-spacing-and-modern-card-section-styling-ensure-the-site-is-fully-responsive-across-mobile-tablet-desktop",
+      "title": "Implement a coherent premium, futuristic dark UI theme across the entire site: black/dark gray base with neon blue/green accents, premium typography, consistent spacing, and modern card/section styling. Ensure the site is fully responsive across mobile/tablet/desktop.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-site-wide-motion-animation-behavior-smooth-page-transitions-between-routes-fade-slide-zoom-and-scroll-triggered-reveal-animations-for-major-sections-use-an-animation-library-e-g-framer-motion-and-keep-animations-smooth-and-non-jarring",
+      "title": "Add site-wide motion/animation behavior: smooth page transitions between routes (fade/slide/zoom) and scroll-triggered reveal animations for major sections. Use an animation library (e.g., Framer Motion) and keep animations smooth and non-jarring.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-the-home-page-as-a-highly-animated-landing-page-with-1-full-screen-hero-section-2-animated-ev-car-visual-slide-in-and-or-charging-glowing-line-effect-3-animated-headline-text-driving-the-future-with-deep-ev-cars-4-cta-buttons-labeled-explore-ev-models-and-learn-more-5-parallax-effect-in-the-hero-background-and-6-animated-stats-for-range-speed-and-battery-life",
+      "title": "Build the Home page as a highly animated landing page with: (1) full-screen hero section, (2) animated EV car visual (slide-in and/or charging/glowing-line effect), (3) animated headline text “Driving the Future with Deep EV Cars”, (4) CTA buttons labeled “Explore EV Models” and “Learn More”, (5) parallax effect in the hero/background, and (6) animated stats for Range, Speed, and Battery Life.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-the-about-us-page-with-a-clean-layout-and-subtle-fade-in-animations-include-content-sections-describing-the-vision-for-sustainable-mobility-and-innovation-in-electric-vehicles-add-a-timeline-journey-animation-describing-milestones-for-deep-ev-cars-and-include-a-set-of-icons-with-hover-effects",
+      "title": "Implement the About Us page with a clean layout and subtle fade-in animations. Include content sections describing: the vision for sustainable mobility and innovation in electric vehicles. Add a timeline/journey animation describing milestones for Deep EV Cars, and include a set of icons with hover effects.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-the-ev-models-page-with-a-responsive-grid-card-layout-of-ev-models-each-card-must-show-a-car-image-range-speed-and-battery-capacity-plus-a-view-details-button-add-hover-animations-lift-glow-scale-and-ensure-page-transition-animations-apply-when-navigating-to-from-this-page",
+      "title": "Implement the EV Models page with a responsive grid/card layout of EV models. Each card must show a car image, Range, Speed, and Battery capacity, plus a “View Details” button. Add hover animations (lift/glow/scale) and ensure page transition animations apply when navigating to/from this page.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-the-extras-features-page-with-sections-covering-ev-charging-solutions-smart-dashboard-technology-autonomous-driving-features-and-battery-safety-fast-charging-add-scroll-triggered-animations-and-illustrated-icons-with-motion-effects-for-each-feature-area",
+      "title": "Implement the Extras/Features page with sections covering: EV charging solutions, smart dashboard technology, autonomous driving features, and battery safety & fast charging. Add scroll-triggered animations and illustrated icons with motion effects for each feature area.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-the-contact-page-with-1-an-animated-contact-form-name-email-message-2-a-google-map-embed-and-3-social-media-icons-with-hover-animations-keep-the-design-clean-and-minimal-while-matching-the-site-theme",
+      "title": "Implement the Contact page with: (1) an animated contact form (name, email, message), (2) a Google Map embed, and (3) social media icons with hover animations. Keep the design clean and minimal while matching the site theme.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-global-footer-displayed-on-every-page-that-always-shows-the-exact-text-powered-by-deepak-ensure-the-site-title-deep-ev-cars-appears-prominently-e-g-in-navbar-hero-and-document-title",
+      "title": "Add a global footer displayed on every page that always shows the exact text: “Powered by Deepak”. Ensure the site title “Deep EV Cars” appears prominently (e.g., in navbar/hero and document title).",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-generate-and-include-required-static-image-assets-for-the-site-hero-car-visual-ev-model-images-and-feature-icons-store-generated-images-in-frontend-public-assets-generated-and-reference-them-directly-from-the-frontend-do-not-proxy-through-the-backend",
+      "title": "Generate and include required static image assets for the site (hero car visual, EV model images, and feature icons). Store generated images in frontend/public/assets/generated and reference them directly from the frontend (do not proxy through the backend).",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-single-source-of-truth-for-the-site-name-e-g-a-shared-constant-config-and-update-all-user-visible-occurrences-of-the-current-site-name-deep-ev-cars-to-use-that-shared-value-including-the-html-title-runtime-document-title-navbar-brand-text-and-page-headings-taglines-where-the-site-name-is-embedded",
+      "title": "Add a single source of truth for the site name (e.g., a shared constant/config) and update all user-visible occurrences of the current site name \"Deep EV Cars\" to use that shared value, including the HTML <title>, runtime document.title, navbar brand text, and page headings/taglines where the site name is embedded.",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-contact-page-contact-information-block-to-show-the-new-address-phone-number-and-email-provided-by-the-user-replacing-the-current-san-francisco-address-1-phone-and-contact-deepevcars-com",
+      "title": "Update the Contact page contact information block to show the new address, phone number, and email provided by the user (replacing the current San Francisco address, +1 phone, and contact@deepevcars.com).",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create multi-page site structure: Home (animated landing), About Us, EV Models, Extras/Features, Contact",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Implement dark futuristic UI theme (black/dark grey) with neon blue/green EV accents; premium responsive design",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Home page: full-screen animated hero with electric car animation, animated headline, CTA buttons, parallax, smooth-scroll animations, and animated stats (Range/Speed/Battery Life)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "About Us page: subtle fade-in animations, sustainability/innovation content, timeline animation, and icon hover effects",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "EV Models page: grid/card layout with car image + range/speed/battery details, View Details button, hover animations, and smooth page transitions",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Extras/Features page: sections for charging, smart dashboard, autonomous driving, battery safety/fast charging with scroll-triggered animations and illustrated motion icons",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Contact page: animated contact form, Google Map embed, and social icons with hover animations",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Site-wide animations: smooth page transitions (fade/slide/zoom) and sticky animated navbar with smooth scrolling",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-9",
+      "summary": "Ensure footer always displays “Powered by Deepak”",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-10",
+      "summary": "Update Contact page details to: address Coimbatore, Tamilnadu; phone 9994315***; email deepu060204@web.com",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Deep EV Cars",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

@@ -1,0 +1,14 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-15T19:50:09.670Z",
+  "summary": "The diff updates the Contact page contact information block in frontend/src/pages/ContactPage.tsx to display the requested new Address, Phone, and Email values, without evidence of changes to the Google Maps iframe URL, contact form behavior, or social icons.",
+  "missing_requirements": [],
+  "hallucinated_features": [],
+  "confidence": 0.74,
+  "changed_files": [
+    "frontend-file-summaries.txt",
+    "frontend/src/pages/ContactPage.tsx",
+    "project_state.json"
+  ]
+}

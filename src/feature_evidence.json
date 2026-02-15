@@ -1,0 +1,23 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-update-the-contact-page-contact-information-block-to-show-the-new-address-phone-number-and-email-provided-by-the-user-replacing-the-current-san-francisco-address-1-phone-and-contact-deepevcars-com",
+      "featureTitle": "Update the Contact page contact information block to show the new address, phone number, and email provided by the user (replacing the current San Francisco address, +1 phone, and contact@deepevcars.com).",
+      "files": [
+        "frontend/src/pages/ContactPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-12"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

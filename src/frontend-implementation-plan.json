@@ -1,0 +1,24 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Update Contact page contact details",
+  "requirements": [
+    {
+      "id": "REQ-12",
+      "summary": "Replace the Contact page address, phone, and email values with the user-provided contact details while leaving all other content unchanged.",
+      "acceptanceCriteria": [
+        "On the Contact page (frontend/src/pages/ContactPage.tsx), the Address field displays \"Coimbatore, Tamil Nadu\" (in English text).",
+        "On the Contact page, the Phone field displays exactly \"9994315***\".",
+        "On the Contact page, the Email field displays exactly \"deepu060204@web.com\".",
+        "No other page content, layout, animations, or styling is changed as part of this update."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/ContactPage.tsx",
+          "operation": "modify",
+          "description": "Update only the Contact Information block values: replace the existing San Francisco address lines with a single English line \"Coimbatore, Tamil Nadu\"; replace the phone value with \"9994315***\"; replace the email value with \"deepu060204@web.com\". Do not change the embedded Google Map iframe src, ContactForm behavior, SocialIcons, or any styling/structure beyond these text replacements."
+        }
+      ]
+    }
+  ]
+}

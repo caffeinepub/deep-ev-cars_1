@@ -1,0 +1,37 @@
+{
+  "kind": "build_request",
+  "title": "Update Contact page contact details",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-12",
+      "text": "Update the Contact page contact information block to show the new address, phone number, and email provided by the user (replacing the current San Francisco address, +1 phone, and contact@deepevcars.com).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "change contact details  adress:coimbatore,tamilnadu phone:9994315*** email:deepu060204@web.com"
+        ]
+      },
+      "acceptanceCriteria": [
+        "On the Contact page (frontend/src/pages/ContactPage.tsx), the Address field displays \"Coimbatore, Tamil Nadu\" (in English text).",
+        "On the Contact page, the Phone field displays exactly \"9994315***\".",
+        "On the Contact page, the Email field displays exactly \"deepu060204@web.com\".",
+        "No other page content, layout, animations, or styling is changed as part of this update."
+      ]
+    }
+  ],
+  "constraints": [
+    "Use English for any user-facing text in this change."
+  ],
+  "nonGoals": [
+    "Do not change the embedded Google Map iframe URL unless explicitly requested.",
+    "Do not change the Contact form behavior or Social icons."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}
